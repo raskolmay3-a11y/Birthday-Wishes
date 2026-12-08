@@ -31,6 +31,9 @@ function updatePage() {
     return;
   }
 
+  locked.hidden = false;
+  message.hidden = true;
+
   const totalSeconds = Math.floor(remaining / 1000);
   hours.textContent = twoDigits(Math.floor(totalSeconds / 3600));
   minutes.textContent = twoDigits(Math.floor((totalSeconds % 3600) / 60));
